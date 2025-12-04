@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QuickCart - Prod</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    .product { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
+    .cart { position: fixed; top: 20px; right: 20px; background: #eee; padding: 10px; }
+    #cartModal { display: none; position: fixed; top: 20%; left: 35%; padding: 20px; background: white; border: 1px solid black; }
+  </style>
+</head>
+<body>
+
+<h1>QuickCart (Prod)</h1>
+
+<div class="cart">
+  Cart: <span id="cartCount">0</span>
+  <button onclick="openCart()">View Cart</button>
+</div>
+
+<div id="products"></div>
+
+<div id="cartModal">
+  <h3>Your Cart</h3>
+  <div id="cartItems"></div>
+  <p>Total: £<span id="cartTotal">0</span></p>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
