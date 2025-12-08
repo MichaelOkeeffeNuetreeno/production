@@ -2,12 +2,7 @@
 <html>
 <head>
   <title>QuickCart - Prod</title>
-  <style>
-    body { font-family: Arial; margin: 20px; }
-    .product { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; }
-    .cart { position: fixed; top: 20px; right: 20px; background: #eee; padding: 10px; }
-    #cartModal { display: none; position: fixed; top: 20%; left: 35%; padding: 20px; background: white; border: 1px solid black; }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -20,7 +15,7 @@
 
 <div id="products"></div>
 
-<div id="cartModal">
+<div id="cartModal" class="cart-modal">
   <h3>Your Cart</h3>
   <div id="cartItems"></div>
   <p>Total: £<span id="cartTotal">0</span></p>
